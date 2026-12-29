@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Session cost dock",
-    "description": "Shows this session's reported tokens and estimated cost under the composer. The bundled catalog covers 64 providers and 2,551 models with provider-aware IDs, cache rates, context-length tiers and multi-currency totals. DeepSeek direct routes use official peak/off-peak pricing and a background-refreshed wallet balance. Click for the three-row bill, token breakdown and rate details."
+    "title": "DSH Moneycount",
+    "description": "DSH Moneycount shows this session's reported tokens and estimated cost under the composer. The bundled catalog covers 64 providers and 2,551 models with provider-aware IDs, cache rates, context-length tiers and multi-currency totals. DeepSeek direct routes use official peak/off-peak pricing and a background-refreshed wallet balance. Click for the three-row bill, token breakdown and rate details."
   }
 }

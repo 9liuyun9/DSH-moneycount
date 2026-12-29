@@ -10,8 +10,8 @@ const read = name => fs.readFileSync(path.join(root, name), 'utf8')
 const manifest = JSON.parse(read('package.json'))
 
 test('bundle manifest declares a complete installable DSH plugin', () => {
-  assert.equal(manifest.name, '@local/dsh-session-cost-dock')
-  assert.equal(manifest.version, '1.1.0')
+  assert.equal(manifest.name, 'dsh-moneycount')
+  assert.equal(manifest.version, '1.1.1')
   assert.equal(manifest.private, true)
   assert.equal(manifest.type, 'module')
   assert.equal(manifest.engines.dsh, '^0.3.0-rc.1')
@@ -23,7 +23,7 @@ test('bundle manifest declares a complete installable DSH plugin', () => {
   for (const entry of ['index.js', 'src/pricing.js', 'src/ledger.js', 'src/catalog.generated.js', 'client.js', 'cordis.patch.yml', 'icon.svg', 'scripts/update-pricing.mjs']) {
     assert.equal(fs.existsSync(path.join(root, entry)), true, entry)
   }
-  assert.match(read('cordis.patch.yml'), /id: session-cost-dock/)
+  assert.match(read('cordis.patch.yml'), /id: dsh-moneycount/)
   assert.match(read('cordis.patch.yml'), /currency: CNY/)
   const icon = read('icon.svg')
   assert.match(icon, /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg" width="36" height="36" viewBox="0 0 36 36">/)
@@ -41,8 +41,8 @@ test('exported locale metadata is localized and free of preview declarations', (
     assert.equal('detail' in data.meta, false)
     assert.equal('docs/DETAIL.md' in data.meta, false)
   }
-  assert.match(JSON.parse(read('locale/zh.json')).meta.title, /会话费用/)
-  assert.match(JSON.parse(read('locale/en.json')).meta.title, /Session cost/)
+  assert.equal(JSON.parse(read('locale/zh.json')).meta.title, 'DSH Moneycount')
+  assert.equal(JSON.parse(read('locale/en.json')).meta.title, 'DSH Moneycount')
 })
 
 test('client module loads without DOM, registers both locales and the bottom dock without duplicate IDs', () => {
@@ -57,7 +57,7 @@ test('client module loads without DOM, registers both locales and the bottom doc
     },
   }
   vm.runInNewContext(read('client.js'), sandbox, { filename: 'client.js' })
-  assert.equal(captured.id, '@local/dsh-session-cost-dock')
+  assert.equal(captured.id, 'dsh-moneycount')
   const fakeReact = {
     createElement() {},
     useState() {},

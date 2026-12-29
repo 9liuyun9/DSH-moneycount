@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-session-cost-dock',
+  id: 'dsh-moneycount',
   factory(require) {
     const React = require('react')
     const h = React.createElement

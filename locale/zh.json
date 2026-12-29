@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "会话费用底栏",
-    "description": "在输入区下方实时显示本次会话的 Token 与估算费用。内置 64 个 AI provider、2,551 个模型价目，按 provider/model 匹配并支持缓存读写、输入上下文分档与多币种；DeepSeek 直连使用官方峰谷价与后台刷新的钱包余额。点击可展开三行账单、构成与计价明细。"
+    "title": "DSH Moneycount",
+    "description": "DSH Moneycount 在输入区下方实时显示本次会话的 Token 与估算费用。内置 64 个 AI provider、2,551 个模型价目，按 provider/model 匹配并支持缓存读写、输入上下文分档与多币种；DeepSeek 直连使用官方峰谷价与后台刷新的钱包余额。点击可展开三行账单、构成与计价明细。"
   }
 }

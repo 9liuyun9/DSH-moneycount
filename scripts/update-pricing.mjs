@@ -22,7 +22,7 @@ async function download(url, destination) {
   for (let attempt = 1; attempt <= 3; attempt += 1) {
     try {
       const response = await fetch(url, {
-        headers: { 'user-agent': 'dsh-session-cost-dock-price-updater/1.1' },
+        headers: { 'user-agent': 'dsh-moneycount-price-updater/1.1' },
         signal: AbortSignal.timeout(180_000),
       })
       if (!response.ok) throw new Error(`HTTP ${response.status}`)
