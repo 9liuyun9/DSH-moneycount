@@ -517,7 +517,6 @@ window.__ModuleLoader__.load({
         'aria-controls': open ? panelId : undefined,
         onClick: () => setOpen(value => !value),
       },
-        brandIcon({ className: 'scd-icon scd-brand' }, 'scd-brand-' + iconKey + '-trigger'),
         h('span', null, 'Token'),
         h('span', { className: 'scd-strong' }, compactTokens(tokens.total)),
         h('span', { className: 'scd-sep', 'aria-hidden': true }, '·'),

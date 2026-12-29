@@ -11,7 +11,7 @@ const manifest = JSON.parse(read('package.json'))
 
 test('bundle manifest declares a complete installable DSH plugin', () => {
   assert.equal(manifest.name, 'dsh-moneycount')
-  assert.equal(manifest.version, '1.1.2')
+  assert.equal(manifest.version, '1.1.3')
   assert.equal(manifest.private, true)
   assert.equal(manifest.type, 'module')
   assert.equal(manifest.engines.dsh, '^0.3.0-rc.1')
@@ -124,6 +124,7 @@ test('client avoids Harness private module imports and hard-coded theme colors',
   const source = read('client.js')
   assert.equal(/require\(['"]@deepseek-ai\//.test(source), false)
   assert.equal(/document\.body\.appendChild|outerHTML|innerHTML\s*=/.test(source), false)
+  assert.equal(source.includes("scd-brand-' + iconKey + '-trigger'"), false)
   const cssMatch = source.match(/const CSS = `([\s\S]*?)`/)
   assert.ok(cssMatch)
   const css = cssMatch[1]
