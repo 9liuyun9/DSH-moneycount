@@ -1,31 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
   <defs>
-    <linearGradient id="costdock-tile" x1="4" y1="3" x2="32" y2="33" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#2b8fe0"/>
-      <stop offset="1" stop-color="#155b9e"/>
+    <linearGradient id="moneycount-royal" x1="4" y1="3" x2="32" y2="33" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3565e8"/>
+      <stop offset="1" stop-color="#142e8f"/>
     </linearGradient>
-    <linearGradient id="costdock-lock" x1="15" y1="7" x2="29" y2="29" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffe9a8"/>
-      <stop offset="1" stop-color="#f1bd52"/>
+    <linearGradient id="moneycount-gold" x1="10" y1="7" x2="26" y2="29" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe590"/>
+      <stop offset="1" stop-color="#f4b940"/>
     </linearGradient>
-    <mask id="costdock-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="36" height="36">
-      <rect width="36" height="36" fill="#fff"/>
-      <g fill="#000" stroke="#000" stroke-linejoin="round">
-        <rect x="15" y="15.1" width="16" height="13.6" rx="4.1" stroke-width="2.6"/>
-        <path d="M17.8 15.6v-3.3a5.2 5.2 0 0 1 10.4 0v3.3" fill="none" stroke-width="5.4" stroke-linecap="round"/>
-      </g>
-    </mask>
   </defs>
-  <rect x="2.2" y="2.2" width="31.6" height="31.6" rx="9.2" fill="url(#costdock-tile)"/>
-  <rect x="3.2" y="3.2" width="29.6" height="29.6" rx="8.2" fill="none" stroke="#a3d6ff" stroke-opacity=".26"/>
-  <g mask="url(#costdock-cut)" fill="none" stroke="#fff" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M5.1 6.8 12.8 15.5 20.5 6.8"/>
-    <path d="M12.8 15.5v12.1"/>
-    <path d="M5.6 18.1h14.4"/>
-    <path d="M5.6 21.9h14.4"/>
+  <rect x="2.2" y="2.2" width="31.6" height="31.6" rx="9.2" fill="url(#moneycount-royal)"/>
+  <rect x="3.2" y="3.2" width="29.6" height="29.6" rx="8.2" fill="none" stroke="#b7cbff" stroke-opacity=".28"/>
+
+  <!-- Lower arrow points left; the gold Y is drawn over it. -->
+  <path d="M28.6 22.3H10.2" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M5.2 22.3 10.4 18.6 10.4 26Z" fill="#fff"/>
+
+  <g fill="none" stroke="url(#moneycount-gold)" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9.4 7.2 18 14.2 26.6 7.2"/>
+    <path d="M18 14.2V29"/>
   </g>
-  <path d="M17.8 15.8v-3.5a5.2 5.2 0 0 1 10.4 0v3.5" fill="none" stroke="url(#costdock-lock)" stroke-width="3"/>
-  <rect x="15" y="15.1" width="16" height="13.6" rx="4.1" fill="url(#costdock-lock)"/>
-  <circle cx="23" cy="21.4" r="1.65" fill="#104d84"/>
-  <path d="M23 22.2v3" fill="none" stroke="#104d84" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Upper arrow points right and is drawn over the Y. -->
+  <path d="M7 15.3H26.2" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M31 15.3 25.8 11.6 25.8 19Z" fill="#fff"/>
 </svg>

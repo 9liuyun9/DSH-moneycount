@@ -11,7 +11,7 @@ const manifest = JSON.parse(read('package.json'))
 
 test('bundle manifest declares a complete installable DSH plugin', () => {
   assert.equal(manifest.name, 'dsh-moneycount')
-  assert.equal(manifest.version, '1.1.1')
+  assert.equal(manifest.version, '1.1.2')
   assert.equal(manifest.private, true)
   assert.equal(manifest.type, 'module')
   assert.equal(manifest.engines.dsh, '^0.3.0-rc.1')
