@@ -1,0 +1,41 @@
+{
+  "name": "@local/dsh-session-cost-dock",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Live per-session token and cost meter for 64 AI providers with tier-aware pricing, a bottom-bar bill and background-refreshed DeepSeek balance.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "update-pricing": "node scripts/update-pricing.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "scripts"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

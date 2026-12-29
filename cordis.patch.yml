@@ -1,0 +1,7 @@
+- insert:
+    - id: session-cost-dock
+      name: '@local/dsh-session-cost-dock'
+      config:
+        currency: CNY
+        balanceRefreshMs: 60000
+        sessionBudget: null
